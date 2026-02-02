@@ -122,4 +122,5 @@ def wordle(words):
 			rprint(f"[bold green]Congrats![/] You successfully guessed the mystery word [bold blue]{answer}[/] in 6 tries or less! Want to play again?")
 		playing = check_restart()
 
-terminal()
+if __name__ == "__main__":
+	terminal()
